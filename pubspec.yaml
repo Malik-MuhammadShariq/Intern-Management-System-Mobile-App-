@@ -1,0 +1,40 @@
+name: intern_management_system
+description: A simple Intern Management System built with Flutter and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  # Dart SDK constraint. Your machine runs Dart 3.14.0 (Flutter 3.50.1).
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Official Material Design library. In Flutter 3.50 this replaces
+  # package:flutter/material.dart, which is now deprecated.
+  material_ui: ^1.1.0
+
+  # Default set of iOS-style icons used by Flutter templates.
+  cupertino_icons: ^1.0.9
+
+  # --- Firebase ---
+  # firebase_core must always be imported/initialized before the others.
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+
+  # --- State management ---
+  provider: ^6.1.5
+
+  # --- UI / animations ---
+  flutter_animate: ^4.5.2
+  google_fonts: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
